@@ -222,3 +222,15 @@ public static List<Proiezione> cercaProiezioni() {
             }
 
         }while()    
+        public static Proiezione(){
+        System.out.println("Inserisci il titolo del film da cercare: ");
+                    String titolo = scanner.nextLine();
+
+        System.out.println("Il titolo di questo film e':  ", getTitolo);
+        System.out.println("Il genere di questo film e':  ", getGenere);
+        System.out.println("Il regista di questo film e':  ", getRegista);
+        System.out.println("L'anno di uscita di questo film e':  ", getAnno);
+        System.out.println("Il minutaggio di questa proiezione e':  ", getDurataMinuti);
+        System.out.println("L'eta' minima consentita per la visione di questo film e':  ", getEtaMinimaPubblico);
+        System.out.println("Il costo del biglietto di questo film e':  ", getCostoBiglietto);
+       }
