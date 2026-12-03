@@ -221,8 +221,8 @@ public static List<Proiezione> cercaProiezioni() {
                 }
             }
 
-        }while()    
-        public static Proiezione(){
+        }while()   
+        public static visualizzaProiezioni(){
         System.out.println("Inserisci il titolo del film da cercare: ");
                     String titolo = scanner.nextLine();
 
@@ -234,3 +234,20 @@ public static List<Proiezione> cercaProiezioni() {
         System.out.println("L'eta' minima consentita per la visione di questo film e':  ", getEtaMinimaPubblico);
         System.out.println("Il costo del biglietto di questo film e':  ", getCostoBiglietto);
        }
+       public static  String gestionePrenotazioni(String titolo, List postiScelti<>){
+        int conta=200;
+        String risultato;
+        boolean disponibili=true;
+        for(int i = 0; i<20; i++){
+           for(int j = 0; j<10 ; j++){
+               if(dipolibili == true)
+                  conta--;
+           
+           }
+         }
+        if(conta==0)
+          String = 'I posti per la proiezione di questo film sono esauriti';
+          return risultato;
+               
+        
+      }
