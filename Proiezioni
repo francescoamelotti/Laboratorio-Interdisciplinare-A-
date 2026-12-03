@@ -192,6 +192,13 @@ public static List<Proiezione> cercaProiezioni() {
                         
                 case 4:
                     GestoreDiProiezioni.cercaPerCostoBiglietto();
+                    System.out.println("Inserisci il costo del biglietto: ");
+                    double costoBiglietto = scanner.nextLine();
+
+                    for(Proiezione proiezione : costoBiglietto) {
+                        if (proiezione.getPrezzo == costoBiglietto)
+                            RisultatoProiezioni.add(proiezione);
+                    }
                     break;
                 case 5:
                     RisultatoProiezioni.clear();    
