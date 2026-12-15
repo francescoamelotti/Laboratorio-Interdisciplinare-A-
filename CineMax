@@ -1,4 +1,5 @@
 package cinemax;
+//test
 
 import java.util.ArrayList;
 import java.util.List;
@@ -29,7 +30,7 @@ public class CineMax {
                         do {
                             switch (scelta) {
                                 case 1:
-                                    GestoreDiProiezioni.ricercaProiezioni();
+                                    GestoreDiProiezioni.cercaProiezioni();
                                     break;
                                 case 2:
                                     GestoreDiProiezioni.visualizzaDettagliProiezioni();
@@ -60,9 +61,11 @@ public class CineMax {
                         {
                             system.out.println("Premere 3 per inserire un film. \nPremere 4 per modificare la data di una proiezione. \nPremere 5 per cancellare una proiezione. \nPremere 0 per effettuare il logout: ");
                             scelta = scanner.nextInt();
-                            do switch (scelta) {
+                            do {
+                                
+                                switch (scelta) {
                                 case 1:
-                                    GestoreDiProiezioni.ricercaProiezioni();
+                                    GestoreDiProiezioni.cercaProiezioni();
                                     break;
                                 case 2:
                                     GestoreDiProiezioni.visualizzaDettagliProiezioni();
@@ -92,7 +95,7 @@ public class CineMax {
                             scelta = scanner.nextInt();
                             do switch (scelta) {
                                 case 1:
-                                    GestoreDiProiezioni.ricercaProiezioni();
+                                    GestoreDiProiezioni.cercaProiezioni();
                                     break;
                                 case 2:
                                     GestoreDiProiezioni.visualizzaDettagliProiezioni();
@@ -121,7 +124,7 @@ public class CineMax {
                     do {
                         switch (scelta) {
                             case 1:
-                                GestoreDiProiezioni.ricercaProiezioni();
+                                GestoreDiProiezioni.cercaProiezioni();
                                 break;
                             case 2:
                                 GestoreDiProiezioni.visualizzaDettagliProiezioni();
