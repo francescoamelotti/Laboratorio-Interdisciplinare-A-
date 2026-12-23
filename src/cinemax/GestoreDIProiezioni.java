@@ -15,19 +15,6 @@ import java.time.format.DateTimeParseException;
 
 public class GestoreDiProiezioni {
 
-    public static void main(String[] args) {
-
-        String percorsoFile = "proiezioni.csv";
-
-        List<Proiezione> listaProiezioni =
-                caricaProiezioniDaCSV(percorsoFile);
-
-        cercaProiezioni(listaProiezioni);
-    }
-
-
-    // CARICAMENTO DELLE PROIEZIONI DAL CSV
-
     public static List<Proiezione> caricaProiezioniDaCSV(
             String filePercorso) {
 
@@ -38,8 +25,7 @@ public class GestoreDiProiezioni {
 
         DateTimeFormatter formatter =
                 DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
-
-        try (BufferedReader br =
+                try (BufferedReader br = 
                      new BufferedReader(new FileReader(filePercorso))) {
 
             while ((riga = br.readLine()) != null) {
@@ -411,23 +397,6 @@ public class GestoreDiProiezioni {
     }
 
 
-    public static String gestionePrenotazioni(
-            String titolo, List<Integer> postiScelti) {
-
-        int conta = 200 - postiScelti.size();
-
-        String risultato ;
-
-        if (conta <= 0) {
-
-            risultato = "I posti per il film " + titolo + " sono esauriti.";
-
-        } 
-        else {
-              risultato = "Posti disponibili per il film " + titolo + ": " + conta;
-        }
-
-        return risultato;
-    }
+    
 
 }
