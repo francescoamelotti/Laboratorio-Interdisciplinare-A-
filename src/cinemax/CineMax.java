@@ -1,5 +1,4 @@
 package cinemax;
-//test
 
 import java.util.ArrayList;
 import java.util.List;
@@ -36,7 +35,7 @@ public class CineMax {
                                     GestoreDiProiezioni.visualizzaDettagliProiezioni();
                                 break;
                                 case 3:
-                                    GestoreDiPrenotazioni.inserisciPrenotazione();
+                                    GestoreDiPrenotazioni.creaPrenotazione();
                                     break;
                                 case 4:
                                     GestoreDiPrenotazioni.visualizzaPrenotazioni();
